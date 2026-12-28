@@ -147,9 +147,9 @@ export default function DigestModal({ digest, onClose }) {
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center">
                   {[
                     ["New Roles", current.total_new],
-                    ["Internships (top)", current.sample_internships],
-                    ["Eligible (top)", current.sample_eligible],
-                    ["India (top)", current.sample_india],
+                    ["Internships", current.sample_internships],
+                    ["Eligible", current.sample_eligible],
+                    ["India", current.sample_india],
                   ].map(([k, v]) => (
                     <div key={k} className="bg-slate-50 border border-slate-200 rounded-lg py-2 px-2">
                       <div className="font-mono font-bold text-[#0F2744] text-base tabular-nums">{v}</div>

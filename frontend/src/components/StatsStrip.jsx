@@ -89,11 +89,11 @@ export default function StatsStrip({ meta, onQuickFilter }) {
               onClick={c.onClick}
               className="text-left bg-white border border-slate-200 hover:border-[#2563EB]/50 rounded-xl p-4 transition-colors cursor-pointer group shadow-[0_1px_2px_rgba(15,23,42,0.03)]"
             >
-              <div className="flex items-center justify-between mb-2">
+              <div className="flex items-start justify-between gap-2 mb-2">
                 <span className="text-[11px] font-medium text-slate-500 uppercase tracking-wide leading-tight">
                   {c.label}
                 </span>
-                <Icon className="w-4 h-4 text-[#1D4372] group-hover:text-[#2563EB] shrink-0" />
+                <Icon className="w-4 h-4 text-[#1D4372] group-hover:text-[#2563EB] shrink-0 mt-0.5" />
               </div>
               <div className="text-2xl font-bold text-[#0F2744] font-mono tabular-nums">
                 {c.value.toLocaleString()}

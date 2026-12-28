@@ -81,9 +81,10 @@ def fetch_smartrecruiters(company: Dict[str, Any], session: requests.Session) ->
                 continue
             seen_ids.add(jid)
             loc_obj = item.get("location") or {}
-            loc_str = loc_obj.get("fullLocation") or ", ".join(
+            raw_loc = loc_obj.get("fullLocation") or ", ".join(
                 p for p in [loc_obj.get("city"), loc_obj.get("region"), loc_obj.get("country")] if p
             ) or "Not specified"
+            loc_str = ", ".join(part.strip() for part in raw_loc.split(",") if part.strip()) or "Not specified"
             raw_mode = "remote" if loc_obj.get("remote") else ("hybrid" if loc_obj.get("hybrid") else "onsite")
             exp_obj = item.get("experienceLevel") or {}
             emp_obj = item.get("typeOfEmployment") or {}

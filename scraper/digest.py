@@ -43,18 +43,30 @@ def build_digest(days: int = 1, db_path: Optional[Path] = None) -> Dict[str, Any
             "SELECT COUNT(*) FROM jobs WHERE status != 'expired' AND discovered_at >= ?",
             (cutoff,),
         ).fetchone()[0]
-        internships = sum(1 for j in jobs if j["job_type"] in ("Internship", "Co-op"))
-        gets = sum(1 for j in jobs if j["job_type"] in ("Graduate Engineer Trainee", "Graduate Apprentice"))
-        eligible = sum(1 for j in jobs if j["eligibility_status"] == "Eligible")
-        india = sum(1 for j in jobs if j["is_india"])
+        internships = conn.execute(
+            "SELECT COUNT(*) FROM jobs WHERE status != 'expired' AND discovered_at >= ? AND job_type IN ('Internship', 'Co-op')",
+            (cutoff,),
+        ).fetchone()[0]
+        gets = conn.execute(
+            "SELECT COUNT(*) FROM jobs WHERE status != 'expired' AND discovered_at >= ? AND job_type IN ('Graduate Engineer Trainee', 'Graduate Apprentice')",
+            (cutoff,),
+        ).fetchone()[0]
+        eligible = conn.execute(
+            "SELECT COUNT(*) FROM jobs WHERE status != 'expired' AND discovered_at >= ? AND eligibility_status = 'Eligible'",
+            (cutoff,),
+        ).fetchone()[0]
+        india = conn.execute(
+            "SELECT COUNT(*) FROM jobs WHERE status != 'expired' AND discovered_at >= ? AND is_india = 1",
+            (cutoff,),
+        ).fetchone()[0]
         return {
             "period_days": days,
             "generated_at": datetime.now(timezone.utc).isoformat(),
             "total_new": int(total),
-            "sample_internships": internships,
-            "sample_get": gets,
-            "sample_eligible": eligible,
-            "sample_india": india,
+            "sample_internships": int(internships),
+            "sample_get": int(gets),
+            "sample_eligible": int(eligible),
+            "sample_india": int(india),
             "highlights": [
                 {
                     "id": j["id"],
