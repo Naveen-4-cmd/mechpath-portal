@@ -1,0 +1,1 @@
+"""MechPath FastAPI backend package."""
