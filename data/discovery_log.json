@@ -1,19 +1,19 @@
 {
-  "run_id": 3,
-  "started_at": "2026-12-29T03:25:53+00:00",
-  "finished_at": "2026-12-29T03:28:12+00:00",
+  "run_id": 4,
+  "started_at": "2026-12-29T11:56:51+00:00",
+  "finished_at": "2026-12-29T11:59:05+00:00",
   "status": "partial_success",
   "sources_attempted": 33,
-  "sources_succeeded": 22,
-  "sources_failed": 11,
-  "raw_jobs_fetched": 10511,
-  "relevant_jobs_found": 1686,
-  "new_jobs_added": 10,
-  "duplicates_skipped": 1676,
+  "sources_succeeded": 23,
+  "sources_failed": 10,
+  "raw_jobs_fetched": 10549,
+  "relevant_jobs_found": 1703,
+  "new_jobs_added": 23,
+  "duplicates_skipped": 1680,
   "expired_marked": 0,
   "links_verified": 250,
   "supabase_synced": false,
-  "total_active_in_db": 1691,
+  "total_active_in_db": 1714,
   "errors": [
     {
       "company": "General Motors",
@@ -54,11 +54,6 @@
       "company": "ABB",
       "source_type": "workday",
       "error": "HTTPError: 429 Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    {
-      "company": "GE Vernova",
-      "source_type": "workday",
-      "error": "HTTPError: 429 Too Many Requests for url: https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs"
     },
     {
       "company": "Hitachi",
