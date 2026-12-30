@@ -1,44 +1,24 @@
 {
-  "run_id": 5,
-  "started_at": "2026-12-29T19:39:03+00:00",
-  "finished_at": "2026-12-29T19:41:18+00:00",
+  "run_id": 6,
+  "started_at": "2026-12-30T01:07:31+00:00",
+  "finished_at": "2026-12-30T01:09:27+00:00",
   "status": "partial_success",
   "sources_attempted": 33,
-  "sources_succeeded": 22,
-  "sources_failed": 11,
-  "raw_jobs_fetched": 10533,
-  "relevant_jobs_found": 1702,
-  "new_jobs_added": 21,
-  "duplicates_skipped": 1681,
+  "sources_succeeded": 26,
+  "sources_failed": 7,
+  "raw_jobs_fetched": 10679,
+  "relevant_jobs_found": 1757,
+  "new_jobs_added": 45,
+  "duplicates_skipped": 1712,
   "expired_marked": 0,
   "links_verified": 250,
   "supabase_synced": false,
-  "total_active_in_db": 1735,
+  "total_active_in_db": 1780,
   "errors": [
-    {
-      "company": "General Motors",
-      "source_type": "workday",
-      "error": "HTTPError: 429 Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    {
-      "company": "Boeing",
-      "source_type": "workday",
-      "error": "HTTPError: 429 Too Many Requests for url: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/EXTERNAL_CAREERS/jobs"
-    },
     {
       "company": "Rolls-Royce",
       "source_type": "workday",
       "error": "HTTPError: 429 Too Many Requests for url: https://rollsroyce.wd3.myworkdayjobs.com/wday/cxs/rollsroyce/professional/jobs"
-    },
-    {
-      "company": "GE Aerospace",
-      "source_type": "workday",
-      "error": "HTTPError: 429 Too Many Requests for url: https://geaerospace.wd5.myworkdayjobs.com/wday/cxs/geaerospace/GE_ExternalSite/jobs"
-    },
-    {
-      "company": "Collins Aerospace",
-      "source_type": "workday",
-      "error": "HTTPError: 429 Too Many Requests for url: https://globalhr.wd5.myworkdayjobs.com/wday/cxs/globalhr/REC_RTX_Ext_Gateway/jobs"
     },
     {
       "company": "Shell",
